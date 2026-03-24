@@ -1,0 +1,35 @@
+{
+  "name": "@nanolier/volta-to-mise-migrator",
+  "version": "1.0.0",
+  "description": "A CLI tool to migrate Volta configuration in package.json to Mise .toml format",
+  "main": "main.mjs",
+  "type": "module",
+  "bin": {
+    "volta-to-mise": "./main.mjs"
+  },
+  "keywords": [
+    "volta",
+    "mise",
+    "migration",
+    "nodejs",
+    "cli",
+    "package-manager",
+    "version-manager"
+  ],
+  "author": "Nanolier",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nanolier/volta-to-mise-migrator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nanolier/volta-to-mise-migrator/issues"
+  },
+  "homepage": "https://github.com/nanolier/volta-to-mise-migrator#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "main.mjs"
+  ]
+}
